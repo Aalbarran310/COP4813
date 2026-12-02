@@ -455,3 +455,53 @@ What I learned: I learned the differences between CMS platforms and how to use J
 
 Created by Alexander Albarran
 COP4813
+==================================================
+ASSIGNMENT 14 - Game Part 2
+==================================================
+Assignment 14 is an educational platform game called Byte's Network
+Quest. The player controls Byte and explores three different worlds,
+collects data crystals, reads clues, and completes Linux command
+challenges to restore the Network Core.
+
+THE THREE WORLDS
+
+- World 1 - Cloud City: focuses on basic networking and route
+  troubleshooting.
+- World 2 - Server Citadel: focuses on Linux server administration.
+- World 3 - VPN Volcano: focuses on firewall rules and VPN security.
+
+EDUCATIONAL COMPONENT
+
+Each world contains ten collectible data crystals. Every crystal
+reveals a clue in Byte's Field Notes. The clues explain the Linux
+command, its action or subcommand, required arguments, and the correct
+order. After collecting all ten crystals, the player reaches a portal
+and has 30 seconds to enter the complete command.
+
+The three portal challenges are:
+
+- World 1: `ip route get 8.8.8.8` - displays the route Linux would use
+  to reach the public DNS address.
+- World 2: `sudo systemctl status apache2` - checks the status of the
+  Apache web server service.
+- World 3: `sudo ufw allow 51820/udp` - adds a UFW rule allowing
+  WireGuard traffic on UDP port 51820.
+
+GAME FEATURES
+
+- Three themed worlds with different layouts.
+- Collectible data crystals and a clue journal.
+- Timed Linux command challenges.
+- Lives, score, enemies, springs, and power-ups.
+- Moving platforms and more challenging layouts in later worlds.
+- Background music, sound controls, pause, and touch controls.
+- A Home link and a restart control in the game header.
+
+CHECKPOINT AND RESPAWN
+
+When Byte activates a checkpoint, the game saves that checkpoint.
+If Byte loses a life after activating it, Byte respawns above the
+floating platform closest to the checkpoint and falls onto that
+platform. The green ground is decorative and is not intended to be
+walkable. Byte also receives temporary invulnerability after
+respawning.
